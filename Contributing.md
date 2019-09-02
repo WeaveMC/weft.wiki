@@ -4,7 +4,8 @@ So, you've found some constants that need unpicking? Here's how to contribute de
 3. Determine whether the constants exist in one of [[Minecraft's libraries|Minecraft-Library-List]] or not. Look at call hierarchies and take your best guess. If you guess wrong, it can be corrected when other contributors review your PR. If the constants exist in an MC library, proceed to 3i; otherwise proceed to 3ii.
    1. Look up the maven identifier for the library [[here|Minecraft-Library-List]]. Check if it already has a constantSource tag inside the config tag in warp-config.xml. A constantSource tag looks like `<constantSource mavenStyleId = "somemavenid"/>`. If it doesn't, add one.
    2. Add the constants to the Weft Constant Library. Look in the main sourceset (src/main/java), in the package `io.github.weavemc.weft`. If there's an appropriate class, add the constants to it, otherwise create one and name it according to the naming conventions below.
-4. If there's an appropriate unpick definition file in the unpick-definitions directory; add the new constants, constant groups, and target method definitions to it; otherwise create one and name it according to the naming conventions below.
+4. If there's an appropriate unpick definition file in the unpick-definitions directory; add the new constants, constant groups, and target method definitions to it; otherwise create one and name it according to the naming conventions below.  
+All class and method names should be fully qualified, and use intermediary mappings.
 5. Test your changes. 
    1. Run `./gradlew publishToMavenLocal` from a command prompt in the weft directory.
    2. Create a simple test project with Loom & [Warp](https://github.com/WeaveMC/warp). Add `mavenLocal` to the repositories block, and change the maven identifier for the `unpickDefinitions` configuration to `io.github.weavemc:weft:1.14.4+build.unknown`.
