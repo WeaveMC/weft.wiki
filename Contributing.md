@@ -12,6 +12,9 @@ All class and method names should be fully qualified, and use intermediary mappi
    3. Run `./gradlew genSources` from a command prompt in the test project directory. Import it into your IDE and check the added constants and target methods are uninlined correctly.
 6. Open a pull request!
 
+### Borrowing names from other sources  
+Weft is CC0, if you choose to borrow names for constants from other projects, you must first check that the license for that project is compatible with CC0. This means, for example, that you cannot borrow names from Forge's Constants class, as Forge is licensed under LGPL 2.1.
+
 ### Naming Conventions
 #### Unpick definitions
 Unpick definition files should be named in lower_snake_case, according to the constant groups they contain (e.g gl11.unpick for OpenGL 1.1 constants).
