@@ -8,7 +8,7 @@ So, you've found some constants that need unpicking? Here's how to contribute de
 All class and method names should be fully qualified, and use intermediary mappings.
 5. Test your changes. 
    1. Run `./gradlew publishToMavenLocal` from a command prompt in the weft directory.
-   2. Create a simple test project with Loom & [Warp](https://github.com/WeaveMC/warp). Add `mavenLocal` to the repositories block, and change the maven identifier for the `unpickDefinitions` configuration to `io.github.weavemc:weft:1.14.4+build.unknown`.
+   2. Create a simple test project with Loom & [Warp](https://github.com/WeaveMC/warp). Add `mavenLocal()` to the repositories block, and change the maven identifier for the `unpickDefinitions` configuration to `io.github.weavemc:weft:1.14.4+build.unknown`.
    3. Run `./gradlew genSources` from a command prompt in the test project directory. Import it into your IDE and check the added constants and target methods are uninlined correctly.
 6. Open a pull request!
 
